@@ -2,7 +2,6 @@
 
 <div align="center">
 
-# Mohammed Zaid
 ### Applied AI & Data Engineering · Intelligent Systems · Dubai, UAE
 
 **Building reliable AI, data infrastructure, and decision-support software for real-world problems.**
@@ -30,6 +29,10 @@ I care about engineering decisions that matter outside a demo: **data quality, r
 
 ## Selected engineering work
 
+[<img src="./assets/talentgraph-card.svg" width="48%" alt="TalentGraph — DATA ENGINEERING"/>](https://github.com/MohammedZaidO/TalentGraph) [<img src="./assets/apex-card.svg" width="48%" alt="APEX Engine — FINANCIAL TECHNOLOGY"/>](https://github.com/MohammedZaidO/apex-engine)
+
+[<img src="./assets/terra-card.svg" width="48%" alt="TerraNexus AI — APPLIED AI + IOT"/>](https://github.com/MohammedZaidO/TerraNexus-AI) [<img src="./assets/liwa-card.svg" width="48%" alt="LiwaLink Nexus — OPERATIONS RESEARCH"/>](https://github.com/MohammedZaidO/LiwaLink-Nexus)
+
 | Project | Engineering focus | Explore |
 | :--- | :--- | :--- |
 | **[TalentGraph](https://github.com/MohammedZaidO/TalentGraph)** | Talent intelligence, reproducible ingestion, PostgreSQL analytics, pipeline reliability | [Source](https://github.com/MohammedZaidO/TalentGraph) |
@@ -42,6 +45,8 @@ I care about engineering decisions that matter outside a demo: **data quality, r
 > **Evidence and limitations matter.** Public demos may use simulation or replay data. TerraNexus field classification is an experimental screening tool, not a validated diagnosis; field calibration and measured water-conservation studies remain pending. LiwaLink's commerce scenarios are simulated, not real transactions. FlowRescue is a workshop operations prototype; healthcare deployment would require separate domain and safety validation.
 
 ## Technology toolkit
+
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
 
 **Languages & analytics:** Python · SQL · TypeScript · JavaScript · Pandas · NumPy · Power BI  
 **ML & intelligent systems:** scikit-learn · Computer Vision · NLP / LLMs · RAG · Mathematical optimization  
