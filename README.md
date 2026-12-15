@@ -1,3 +1,5 @@
+<p align="center"><img src="./assets/profile-banner.svg" alt="Mohammed Zaid — Applied AI and Data Engineering" width="100%" /></p>
+
 <div align="center">
 
 # Mohammed Zaid
